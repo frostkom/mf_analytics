@@ -2,7 +2,7 @@
 
 class mf_analytics
 {
-	var $footer_output;
+	public $footer_output;
 
 	function __construct(){}
 
